@@ -1,10 +1,27 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Candidate data and generated reports (do not commit personal resumes)
+resumes/*
+!resumes/.gitkeep
+results.csv
+*.csv
+
 # Python-generated files
 __pycache__/
-*.py[oc]
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Build artifacts
 build/
 dist/
 wheels/
-*.egg-info
-
-# Virtual environments
-.venv
+*.egg-info/
